@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Masuk | Teravolta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<!-- Sesuaikan path Bootstrap dengan folder proyekmu -->
+<link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="login" data-title="Masuk">
+<section id="view" class="login">
+<div class="login-art"><img src="logo.png" alt="Logo Teravolta"><h2>Hemat listrik, berjalan otomatis.</h2><p>Kontrol, jadwalkan, dan pantau lampu rumah dari satu platform IoT.</p></div>
+<div class="login-form"><form class="card-tv" id="fl">
+<h1>Masuk ke Teravolta</h1><p class="text-secondary small">Pilih peran, lalu masuk dengan akunmu.</p>
+<div class="btn-group w-100 mb-3" role="group" aria-label="Pilih peran">
+<input type="radio" class="btn-check" name="role" id="rU" value="pengguna" checked><label class="btn btn-outline-tv" for="rU">Pengguna</label>
+<input type="radio" class="btn-check" name="role" id="rA" value="admin"><label class="btn btn-outline-tv" for="rA">Admin</label></div>
+<div class="mb-3"><label class="form-label small" for="u">Username</label><input class="form-control" id="u" name="u" autocomplete="username" required></div>
+<div class="mb-2"><label class="form-label small" for="p">Kata sandi</label><input class="form-control" id="p" name="p" type="password" autocomplete="current-password" required></div>
+<div class="err" id="err" role="alert"></div>
+<button class="btn btn-tv w-100 mb-3">Masuk</button>
+<div class="demo" id="demo"></div></form></div>
+</section>
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

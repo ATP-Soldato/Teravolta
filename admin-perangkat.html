@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manajemen Perangkat | Teravolta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<!-- Sesuaikan path Bootstrap dengan folder proyekmu -->
+<link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="admin-perangkat" data-title="Manajemen Perangkat">
+<section id="view">
+<form class="card-tv mb-3" id="fd"><div class="row g-2 align-items-end"><div class="col-12 col-md-4"><label class="form-label small">Nama lampu</label><input class="form-control" name="nama" required placeholder="Lampu Taman"></div><div class="col-6 col-md-3"><label class="form-label small">Ruangan</label><input class="form-control" name="ruang" required placeholder="Taman"></div><div class="col-6 col-md-2"><label class="form-label small">Daya (watt)</label><input class="form-control" type="number" name="watt" min="1" value="10" required></div><div class="col-12 col-md-3"><button class="btn btn-tv w-100">Tambah perangkat</button></div></div></form>
+<div class="card-tv wrap-x p-0" id="dev"></div>
+</section>
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

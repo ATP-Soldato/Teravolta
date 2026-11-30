@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontrol Lampu | Teravolta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<!-- Sesuaikan path Bootstrap dengan folder proyekmu -->
+<link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="kontrol" data-title="Kontrol Lampu">
+<section id="view">
+<div class="bar"><div><b>Kontrol semua lampu</b><div class="small text-secondary">Ubah seluruh lampu sekaligus.</div></div><div class="d-flex gap-2"><button class="btn btn-tv" id="allOn">Nyalakan semua</button><button class="btn btn-outline-dark" id="allOff">Matikan semua</button></div></div>
+<div class="row g-3" id="lamps"></div>
+<div class="note">Tombol di halaman ini hanya mengubah status simulasi. Untuk lampu nyata, diperlukan mikrokontroler, jaringan, dan backend/API.</div>
+</section>
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

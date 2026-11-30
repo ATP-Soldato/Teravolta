@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tentang Teravolta | Teravolta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<!-- Sesuaikan path Bootstrap dengan folder proyekmu -->
+<link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="tentang" data-title="Tentang Teravolta">
+<section id="view">
+<div class="hero"><div><div class="name-split">Tera<span class="plus">+</span>Volta<small>hemat listrik sebesar tera, berjalan otomatis</small></div></div></div>
+<div class="row g-3">
+<div class="col-12 col-lg-6"><div class="card-tv"><h3 class="h5 fw-bold">Arti nama</h3><p><b>Tera</b> adalah awalan satuan untuk 10<sup>12</sup>, angka yang sangat besar. <b>Volta</b> merujuk pada volt, satuan tegangan listrik, yang diambil dari nama Alessandro Volta. Digabung, Teravolta berarti penghematan listrik yang besar, dibangun dari kebiasaan kecil yang konsisten.</p></div></div>
+<div class="col-12 col-lg-6"><div class="card-tv"><h3 class="h5 fw-bold">Mengapa hemat "se-tera"?</h3><p>Penghematan tidak bergantung pada ingatan penghuni rumah. Lampu mati sendiri sesuai jadwal, setiap hari, tanpa celah lupa. Penghematan kecil yang terjadi terus-menerus itulah yang terakumulasi besar. Angka yang tampil di website ini masih estimasi simulasi.</p></div></div></div>
+<h2 class="lead-h">Nama ini diterapkan di website</h2>
+<div class="card-tv wrap-x p-0"><table class="tv-table"><thead><tr><th>Makna nama</th><th>Penerapan di website</th><th>Halaman</th></tr></thead><tbody>
+<tr><td>Hemat otomatis</td><td>Jadwal menyalakan dan mematikan lampu tanpa campur tangan pengguna.</td><td><a href="jadwal.html">Jadwal Otomatis</a></td></tr>
+<tr><td>Hemat terlihat</td><td>Cincin di dashboard dan kartu estimasi hemat (kWh) menampilkan hasil penghematan.</td><td><a href="index.html">Dashboard</a></td></tr>
+<tr><td>Hemat terukur</td><td>Riwayat membedakan aksi manual dan otomatis; laporan menghitung estimasi hemat per lampu.</td><td><a href="riwayat.html">Riwayat</a>, <a href="admin-laporan.html">Laporan</a></td></tr>
+<tr><td>Hemat terkelola</td><td>Admin mengatur perangkat dan jadwal agar tidak ada lampu yang menyala tanpa perlu.</td><td><a href="admin-perangkat.html">Perangkat</a>, <a href="admin-jadwal.html">Jadwal</a></td></tr></tbody></table></div>
+<h2 class="lead-h">Latar belakang dan alur sistem</h2>
+<div class="row g-3"><div class="col-12 col-lg-6"><div class="card-tv"><p class="mb-0">Lampu yang dikendalikan manual sering lupa dimatikan. Dengan konsep IoT, lampu dapat dipantau dan dikendalikan dari satu antarmuka, lalu dijadwalkan agar hemat listrik.</p></div></div>
+<div class="col-12 col-lg-6"><div class="card-tv"><p class="mb-0">Alur: pengguna memilih lampu atau jadwal, antarmuka mengirim perintah, sistem IoT memprosesnya, status lampu diperbarui dan dicatat ke riwayat. Pada demo ini, perangkat masih disimulasikan di browser.</p></div></div></div>
+</section>
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

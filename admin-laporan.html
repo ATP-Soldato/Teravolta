@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laporan Penggunaan | Teravolta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<!-- Sesuaikan path Bootstrap dengan folder proyekmu -->
+<link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="admin-laporan" data-title="Laporan Penggunaan">
+<section id="view">
+<div class="row g-3 mb-3"><div class="col-6 col-lg-3"><div class="card-tv stat"><b id="rTot">0</b><span>Total aksi tercatat</span></div></div><div class="col-6 col-lg-3"><div class="card-tv stat"><b id="rMan">0</b><span>Aksi manual</span></div></div><div class="col-6 col-lg-3"><div class="card-tv stat"><b id="rOto">0</b><span>Aksi otomatis (jadwal)</span></div></div><div class="col-6 col-lg-3"><div class="card-tv stat"><b id="rH">0</b><span>Estimasi hemat listrik</span></div></div></div><div class="card-tv wrap-x p-0" id="rTab"></div>
+<div class="note">Estimasi hemat adalah simulasi: setiap lampu yang mati otomatis dianggap menghemat 2 jam pemakaian sesuai dayanya.</div>
+</section>
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

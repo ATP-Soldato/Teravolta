@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard | Teravolta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<!-- Sesuaikan path Bootstrap dengan folder proyekmu -->
+<link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="index" data-title="Dashboard">
+<section id="view">
+<div class="hero"><div><h2>Lampu rumah yang tahu kapan harus mati.</h2><p>Teravolta menyalakan dan mematikan lampu sesuai jadwal, sehingga hemat listrik berjalan otomatis tanpa perlu diingat.</p><a class="btn btn-tv" href="jadwal.html">Atur jadwal otomatis</a> <a class="btn btn-outline-light ms-1" href="kontrol.html">Kontrol lampu</a></div>
+<div class="ring"><svg width="170" height="170" viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" fill="none" stroke="#ffffff" stroke-opacity=".28" stroke-width="10"/><circle id="ringArc" cx="60" cy="60" r="52" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-dasharray="0 326.7"/></svg><div class="ring-txt"><b id="ringTxt">0%</b><small>lampu sedang mati</small></div></div></div>
+<div class="row g-3"><div class="col-12 col-sm-4"><div class="card-tv stat"><b id="sOn">0</b><span>Lampu menyala sekarang</span></div></div><div class="col-12 col-sm-4"><div class="card-tv stat"><b id="sJ">0</b><span>Jadwal otomatis aktif</span></div></div><div class="col-12 col-sm-4"><div class="card-tv stat"><b id="sH">0</b><span>Estimasi hemat dari jadwal</span></div></div></div>
+<h2 class="lead-h">Fitur untuk pengguna</h2>
+<div class="row g-3"><div class="col-12 col-md-4"><a class="card-tv menu-card" href="kontrol.html"><span class="menu-ic">☼</span><h3>Kontrol Lampu</h3><p>Nyalakan atau matikan lampu satu per satu atau sekaligus.</p></a></div><div class="col-12 col-md-4"><a class="card-tv menu-card" href="jadwal.html"><span class="menu-ic">◷</span><h3>Jadwal Otomatis</h3><p>Atur jam lampu menyala dan mati agar listrik tidak terbuang.</p></a></div><div class="col-12 col-md-4"><a class="card-tv menu-card" href="riwayat.html"><span class="menu-ic">☰</span><h3>Riwayat Penggunaan</h3><p>Lihat kapan lampu dinyalakan dan oleh siapa: manual atau jadwal.</p></a></div></div>
+<div class="note">Mengapa bernama Teravolta? <a href="tentang.html">Baca arti nama dan penerapannya di website ini</a>.</div>
+</section>
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
