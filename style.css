@@ -78,6 +78,7 @@ body:not(.ready) #view{visibility:hidden}
 .demo{background:#eef3fc;border-radius:8px;padding:9px 12px;font-size:13px;color:var(--ink)}
 @media(max-width:800px){.login{grid-template-columns:1fr}.login-art{padding:30px 20px}.login-art img{width:110px;margin-bottom:14px}.login-art p{display:none}}
 :root{color-scheme:light}
-.form-control,.form-select{background-color:#fff;color:var(--ink);border:1px solid var(--soft)}
-.form-control::placeholder{color:#70717f}
-.form-control:focus,.form-select:focus{border-color:var(--blue);outline:2px solid var(--blue);outline-offset:0}
+input,select,textarea{background-color:#fff!important;color:#000!important;-webkit-text-fill-color:#000;caret-color:#000;border:1px solid var(--soft)}
+input::placeholder,textarea::placeholder{color:#70717f;-webkit-text-fill-color:#70717f}
+input:-webkit-autofill{-webkit-text-fill-color:#000;box-shadow:0 0 0 1000px #fff inset}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:2px solid var(--blue);outline-offset:0}
